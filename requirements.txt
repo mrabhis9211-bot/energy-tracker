@@ -1,0 +1,6 @@
+pathway
+pandas
+numpy
+python-dotenv
+streamlit
+plotly
